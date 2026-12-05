@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin-dashboard/
+Disallow: /parent-dashboard/
+Disallow: /teacher-dashboard/
+Disallow: /system-admin/
+
+Sitemap: https://myschool.co.tz/sitemap.xml

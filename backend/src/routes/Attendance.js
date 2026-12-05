@@ -1,0 +1,24 @@
+const router = require("express").Router();
+const moduleGuard = require("../middleware/moduleGuard");
+const { enforceTenant } = require("../middleware/tenant");
+const c = require("../controllers/attendance/Attendance");
+
+router.use(enforceTenant, moduleGuard("results"));
+router.get("/geo", c.getGeo);
+router.put("/geo", c.setGeo);
+router.get("/me/today", c.myToday);
+router.post("/me/check-in", c.checkIn);
+router.post("/me/check-out", c.checkOut);
+router.get("/teachers", c.teachersOnDay);
+router.get("/devices", c.devices);
+router.delete("/devices/:userId", c.resetDevice);
+router.get("/timetable", c.listTimetable);
+router.post("/timetable", c.createSlot);
+router.put("/timetable/:id", c.updateSlot);
+router.delete("/timetable/:id", c.removeSlot);
+router.get("/lessons/mine", c.myLessons);
+router.get("/lessons/:id/students", c.lessonStudents);
+router.put("/lessons/:id/students", c.markStudents);
+router.get("/students/:id", c.studentRecord);
+router.get("/report", c.classReport);
+module.exports = router;

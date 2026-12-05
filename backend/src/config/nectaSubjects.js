@@ -1,0 +1,93 @@
+// Subjects examined by NECTA, taken from NECTA's examination format booklets:
+//   PRIMARY  -> "Format for Primary School Leaving Examinations" (PSLE, revised Jan 2024)
+//   O-Level  -> "Certificate of Secondary Education Examination Formats" (CSEE, Oct 2022;
+//               the Qualifying Test for private candidates is not a subject and is left out)
+//   A-Level  -> "ACSEE Examination Formats" (2019)
+// A school can pick from these (the code and name then stay exactly as NECTA prints them) or
+// add its own custom subjects. [code, name]
+const NECTA_SUBJECTS = {
+  PRIMARY: {
+    exam: "PSLE",
+    title: "NECTA Primary (PSLE)",
+    subjects: [
+      ["01", "Kiswahili"],
+      ["02", "English Language"],
+      ["03", "Social Studies and Vocational Skills"],
+      ["04", "Mathematics"],
+      ["05", "Science and Technology"],
+      ["06", "Civic and Moral Education"],
+    ],
+  },
+  "O-Level": {
+    exam: "CSEE",
+    title: "NECTA O-Level (CSEE)",
+    subjects: [
+      ["011", "Civics"],
+      ["012", "History"],
+      ["013", "Geography"],
+      ["014", "Bible Knowledge"],
+      ["015", "Elimu ya Dini ya Kiislamu"],
+      ["016", "Fine Art"],
+      ["017", "Music"],
+      ["018", "Physical Education"],
+      ["019", "Theatre Arts"],
+      ["021", "Kiswahili"],
+      ["022", "English Language"],
+      ["023", "French Language"],
+      ["024", "Literature in English"],
+      ["025", "Arabic Language"],
+      ["026", "Chinese Language"],
+      ["031", "Physics"],
+      ["032", "Chemistry"],
+      ["033", "Biology"],
+      ["034", "Agriculture"],
+      ["035", "Engineering Science"],
+      ["036", "Information and Computer Studies"],
+      ["041", "Basic Mathematics"],
+      ["042", "Additional Mathematics"],
+      ["051", "Food and Human Nutrition"],
+      ["052", "Textiles and Garment Construction"],
+      ["061", "Commerce"],
+      ["062", "Book Keeping"],
+      ["071", "Building Construction"],
+      ["072", "Architectural Draughting"],
+      ["073", "Civil Engineering Surveying"],
+      ["074", "Wood and Painting Engineering"],
+      ["080", "Electrical Engineering"],
+      ["081", "Electronics and Communication Engineering"],
+      ["082", "Electrical Draughting"],
+      ["083", "Electronics Draughting"],
+      ["087", "Automotive Engineering"],
+      ["088", "Manufacturing Engineering"],
+      ["091", "Engineering Drawing"],
+    ],
+  },
+  "A-Level": {
+    exam: "ACSEE",
+    title: "NECTA A-Level (ACSEE)",
+    subjects: [
+      ["111", "General Studies"],
+      ["112", "History"],
+      ["113", "Geography"],
+      ["114", "Divinity"],
+      ["115", "Islamic Knowledge"],
+      ["121", "Kiswahili"],
+      ["122", "English Language"],
+      ["123", "French Language"],
+      ["125", "Arabic Language"],
+      ["131", "Physics"],
+      ["132", "Chemistry"],
+      ["133", "Biology"],
+      ["134", "Agriculture"],
+      ["136", "Computer Science"],
+      ["141", "Basic Applied Mathematics"],
+      ["142", "Advanced Mathematics"],
+      ["151", "Economics"],
+      ["152", "Commerce"],
+      ["153", "Accountancy"],
+      ["155", "Food and Human Nutrition"],
+    ],
+  },
+};
+
+module.exports = { NECTA_SUBJECTS };
